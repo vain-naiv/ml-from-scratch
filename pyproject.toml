@@ -1,0 +1,23 @@
+[project]
+name = "ml-from-scratch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vain", email = "v1998632@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "graphviz>=0.21",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pip>=26.3.1",
+]
+
+[project.scripts]
+ml-from-scratch = "ml_from_scratch:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
